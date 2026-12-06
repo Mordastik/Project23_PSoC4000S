@@ -1,0 +1,16 @@
+# PSoC Creator generated & build artifacts
+**/CortexM0p/
+**/Generated_Source/
+**/codegentemp/
+**/Export/
+
+# Per-user IDE workspace/project files
+*.cywrk.*
+*.cyprj.*
+*.cyfit
+*.rpt
+*.log
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
